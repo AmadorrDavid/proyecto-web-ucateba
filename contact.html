@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto – Explora Barahona</title>
+  <meta name="description" content="Formulario de contacto de Explora Barahona para sugerir destinos o avisar de datos incorrectos.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='14' ry='13' fill='%231AA6B7'/%3E%3Cellipse cx='12' cy='12' rx='6' ry='3' fill='white' opacity='.8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:wght@700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__interior">
+      <a class="marca" href="index.html">Explora Barahona</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="pagina-encabezado">
+      <div class="contenedor">
+        <h1>Contacto</h1>
+        <p class="lead">Escribe para sugerir un destino, avisar de un dato incorrecto o hacer una pregunta sobre el sitio.</p>
+      </div>
+    </header>
+
+    <section class="seccion" aria-labelledby="titulo-formulario">
+      <div class="contenedor contacto__rejilla">
+        <div>
+          <h2 id="titulo-formulario">Envía un mensaje</h2>
+          <p class="nota">Este formulario es una demostración: valida los datos, pero no envía el mensaje a ningún servidor.</p>
+
+          <div class="confirmacion" id="confirmacion" role="status" tabindex="-1" hidden>
+            <p></p>
+          </div>
+
+          <form class="formulario" id="form-contacto" novalidate>
+            <div class="resumen-errores" id="resumen-errores" role="alert" tabindex="-1" hidden></div>
+
+            <div class="campo">
+              <label for="nombre">Nombre <span class="obligatorio">(obligatorio)</span></label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="error-nombre">
+              <p class="mensaje-error" id="error-nombre"></p>
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico <span class="obligatorio">(obligatorio)</span></label>
+              <input id="correo" name="correo" type="email" autocomplete="email" required maxlength="100" aria-describedby="ayuda-correo error-correo">
+              <p class="ayuda" id="ayuda-correo">Ejemplo: nombre@correo.com</p>
+              <p class="mensaje-error" id="error-correo"></p>
+            </div>
+
+            <div class="campo">
+              <label for="asunto">Asunto <span class="obligatorio">(obligatorio)</span></label>
+              <select id="asunto" name="asunto" required aria-describedby="error-asunto">
+                <option value="">Elige un asunto</option>
+                <option value="sugerir">Sugerir un destino</option>
+                <option value="corregir">Avisar de un dato incorrecto</option>
+                <option value="pregunta">Hacer una pregunta</option>
+                <option value="otro">Otro</option>
+              </select>
+              <p class="mensaje-error" id="error-asunto"></p>
+            </div>
+
+            <div class="campo">
+              <label for="mensaje">Mensaje <span class="obligatorio">(obligatorio, mínimo 10 caracteres)</span></label>
+              <textarea id="mensaje" name="mensaje" rows="6" required minlength="10" maxlength="500" aria-describedby="contador-mensaje error-mensaje"></textarea>
+              <p class="contador" id="contador-mensaje">0 de 500 caracteres</p>
+              <p class="mensaje-error" id="error-mensaje"></p>
+            </div>
+
+            <button class="boton boton--primario" type="submit">Enviar mensaje</button>
+          </form>
+        </div>
+
+        <aside class="lateral" aria-labelledby="titulo-lateral">
+          <h2 id="titulo-lateral">Qué puedes escribir</h2>
+          <ul>
+            <li>Un lugar de Barahona que falta en el catálogo.</li>
+            <li>Una localidad o una descripción que esté mal.</li>
+            <li>Una duda sobre cómo se hizo el sitio.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <p class="pie__marca">Explora Barahona</p>
+      <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I, UCATEBA, 2026</p>
+    </div>
+  </footer>
+  <script src="js/contact.js"></script>
+</body>
+</html>

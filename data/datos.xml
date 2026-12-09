@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<destinos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="datos.xsd">
+
+  <destino id="D01">
+    <nombre>Playa San Rafael</nombre>
+    <localidad>Paraíso</localidad>
+    <categoria>Playa</categoria>
+    <descripcion>Playa del municipio de Paraíso donde un río de agua fresca se encuentra con el mar Caribe. Es un lugar popular para bañarse, comer pescado frito y pasar el día en familia.</descripcion>
+  </destino>
+
+  <destino id="D02">
+    <nombre>Balneario Los Patos</nombre>
+    <localidad>Paraíso</localidad>
+    <categoria>Río y balneario</categoria>
+    <descripcion>Un río muy corto de agua dulce desemboca en el mar a pocos pasos de la playa. Allí se puede alternar entre el agua fresca del río y el oleaje del Caribe.</descripcion>
+  </destino>
+
+  <destino id="D03">
+    <nombre>Laguna de Rincón</nombre>
+    <localidad>Cabral</localidad>
+    <categoria>Naturaleza</categoria>
+    <descripcion>Una de las lagunas de agua dulce más grandes del país, rodeada de vegetación y muy visitada por aves. Se recorre en bote y es un buen plan para ver la naturaleza con calma.</descripcion>
+  </destino>
+
+  <destino id="D04">
+    <nombre>Minas de Larimar</nombre>
+    <localidad>Los Checheses, Bahoruco</localidad>
+    <categoria>Cultura</categoria>
+    <descripcion>Zona de la sierra de donde se extrae el larimar, una piedra azul que solo se encuentra en República Dominicana. Es un buen lugar para conocer su historia y comprar joyas y artesanías hechas con ella.</descripcion>
+  </destino>
+
+  <destino id="D05">
+    <nombre>Cachote</nombre>
+    <localidad>Cachote, Sierra de Bahoruco</localidad>
+    <categoria>Ecoturismo</categoria>
+    <descripcion>Comunidad de montaña de clima fresco y bosque nublado, ideal para caminatas y observación de aves. Ofrece una experiencia de ecoturismo muy distinta a la de la costa.</descripcion>
+  </destino>
+
+  <destino id="D06">
+    <nombre>Polo Magnético</nombre>
+    <localidad>Polo</localidad>
+    <categoria>Atracción</categoria>
+    <descripcion>Tramo de carretera cerca de Polo donde los vehículos parecen subir solos la cuesta si se dejan en neutro. Se atribuye al magnetismo, aunque suele explicarse como una ilusión óptica del terreno.</descripcion>
+  </destino>
+
+</destinos>

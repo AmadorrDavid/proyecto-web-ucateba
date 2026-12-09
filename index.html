@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio – Explora Barahona</title>
+  <meta name="description" content="Guía de destinos turísticos de la provincia de Barahona: playas, ríos, laguna, larimar y sierra.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='14' ry='13' fill='%231AA6B7'/%3E%3Cellipse cx='12' cy='12' rx='6' ry='3' fill='white' opacity='.8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:wght@700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__interior">
+      <a class="marca" href="index.html">Explora Barahona</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="contenedor hero__rejilla">
+        <div class="hero__texto">
+          <h1 id="titulo-hero">Del mar Caribe a la sierra de Bahoruco</h1>
+          <p class="lead">Playas, ríos, una laguna, la piedra larimar y bosque nublado. Explora los destinos de la provincia de Barahona y planea tu visita.</p>
+          <div class="acciones">
+            <a class="boton boton--primario" href="catalog.html">Ver el catálogo de destinos</a>
+            <a class="boton boton--secundario" href="about.html">Conocer el proyecto</a>
+          </div>
+        </div>
+        <div class="piedra" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-destacados">
+      <div class="contenedor">
+        <h2 id="titulo-destacados">Tres lugares para empezar</h2>
+        <p>Una playa, una laguna y la mina de una piedra que solo existe en República Dominicana.</p>
+
+        <div class="rejilla-tarjetas">
+          <article class="tarjeta tarjeta--playa">
+            <div class="tarjeta__mosaico" aria-hidden="true"></div>
+            <div class="tarjeta__cuerpo">
+              <p class="etiqueta">Playa</p>
+              <h3>Playa San Rafael</h3>
+              <p class="lugar">Paraíso</p>
+              <p>Un río de agua fresca se encuentra con el mar Caribe. Buen lugar para bañarse y comer pescado frito.</p>
+              <a class="enlace-tarjeta" href="catalog.html#D01">Ver en el catálogo<span class="sr-solo">: Playa San Rafael</span></a>
+            </div>
+          </article>
+
+          <article class="tarjeta tarjeta--laguna">
+            <div class="tarjeta__mosaico" aria-hidden="true"></div>
+            <div class="tarjeta__cuerpo">
+              <p class="etiqueta">Naturaleza</p>
+              <h3>Laguna de Rincón</h3>
+              <p class="lugar">Cabral</p>
+              <p>Una de las lagunas de agua dulce más grandes del país, con aves y paseos en bote.</p>
+              <a class="enlace-tarjeta" href="catalog.html#D03">Ver en el catálogo<span class="sr-solo">: Laguna de Rincón</span></a>
+            </div>
+          </article>
+
+          <article class="tarjeta tarjeta--larimar">
+            <div class="tarjeta__mosaico" aria-hidden="true"></div>
+            <div class="tarjeta__cuerpo">
+              <p class="etiqueta">Cultura</p>
+              <h3>Minas de Larimar</h3>
+              <p class="lugar">Los Checheses, Bahoruco</p>
+              <p>De aquí sale el larimar, una piedra azul que solo se encuentra en República Dominicana.</p>
+              <a class="enlace-tarjeta" href="catalog.html#D04">Ver en el catálogo<span class="sr-solo">: Minas de Larimar</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="titulo-banda">
+      <div class="contenedor">
+        <div class="banda">
+          <h2 id="titulo-banda">Todos los destinos en una tabla</h2>
+          <p>El catálogo reúne la localidad, la categoría y una descripción de cada lugar. Se genera a partir de un archivo XML.</p>
+          <a class="boton boton--primario" href="catalog.html">Abrir el catálogo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <p class="pie__marca">Explora Barahona</p>
+      <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I, UCATEBA, 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified">
+
+  <!-- ID: empieza con D y lleva dos dígitos (D01, D02...). Al usar xs:ID, el XSD también exige que sea único. -->
+  <xs:simpleType name="tipoId">
+    <xs:restriction base="xs:ID">
+      <xs:pattern value="D\d{2}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Texto que no puede estar vacío ni ser solo espacios. -->
+  <xs:simpleType name="textoNoVacio">
+    <xs:restriction base="xs:string">
+      <xs:minLength value="1"/>
+      <xs:pattern value=".*\S.*"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Lista cerrada de categorías permitidas. -->
+  <xs:simpleType name="tipoCategoria">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Playa"/>
+      <xs:enumeration value="Río y balneario"/>
+      <xs:enumeration value="Naturaleza"/>
+      <xs:enumeration value="Cultura"/>
+      <xs:enumeration value="Ecoturismo"/>
+      <xs:enumeration value="Atracción"/>
+      <xs:enumeration value="Ciudad"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Descripción: texto no vacío de hasta 400 caracteres. -->
+  <xs:simpleType name="tipoDescripcion">
+    <xs:restriction base="textoNoVacio">
+      <xs:maxLength value="400"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:element name="destinos">
+    <xs:complexType>
+      <xs:sequence>
+        <!-- Mínimo 6 destinos, como exige el enunciado. -->
+        <xs:element name="destino" minOccurs="6" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="nombre" type="textoNoVacio"/>
+              <xs:element name="localidad" type="textoNoVacio"/>
+              <xs:element name="categoria" type="tipoCategoria"/>
+              <xs:element name="descripcion" type="tipoDescripcion"/>
+            </xs:sequence>
+            <xs:attribute name="id" type="tipoId" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+</xs:schema>

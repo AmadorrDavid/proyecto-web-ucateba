@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acerca de – Explora Barahona</title>
+  <meta name="description" content="Propósito del proyecto Explora Barahona, a quién va dirigido, tecnologías usadas y autor.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='14' ry='13' fill='%231AA6B7'/%3E%3Cellipse cx='12' cy='12' rx='6' ry='3' fill='white' opacity='.8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:wght@700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__interior">
+      <a class="marca" href="index.html">Explora Barahona</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html" aria-current="page">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="pagina-encabezado">
+      <div class="contenedor">
+        <h1>Acerca del proyecto</h1>
+        <p class="lead">Explora Barahona es un sitio turístico hecho como proyecto final de Diseño de Páginas y Aplicaciones Web I en la UCATEBA.</p>
+      </div>
+    </header>
+
+    <section class="seccion" aria-labelledby="titulo-proposito">
+      <div class="contenedor">
+        <h2 id="titulo-proposito">Propósito</h2>
+        <p>Reunir en un solo lugar algunos destinos de la provincia de Barahona, para que quien planea una visita sepa qué hay, dónde queda y de qué tipo de lugar se trata.</p>
+        <p>También muestra cómo un sitio web puede separar los datos de su presentación: los destinos viven en un archivo XML y la página del catálogo se genera a partir de él.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-publico">
+      <div class="contenedor">
+        <h2 id="titulo-publico">¿Para quién es?</h2>
+        <p>Para personas, dominicanas o extranjeras, que quieren conocer Barahona y necesitan una primera idea de qué visitar. Y, dentro de la clase, para el profesor y los compañeros que revisan el proyecto.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-catalogo">
+      <div class="contenedor">
+        <h2 id="titulo-catalogo">Cómo se genera el catálogo</h2>
+        <ol class="pasos">
+          <li>Los destinos se escriben en <code>data/datos.xml</code>: identificador, nombre, localidad, categoría y descripción.</li>
+          <li>El esquema <code>data/datos.xsd</code> comprueba que cada destino tenga todos sus campos y que la categoría sea una de las permitidas.</li>
+          <li>La hoja <code>data/catalogo.xsl</code> (XSLT) convierte cada destino en una fila de la tabla.</li>
+          <li>Un script de Python inserta la tabla en <code>catalog.html</code>. Si cambia el XML, se ejecuta de nuevo y el catálogo se actualiza.</li>
+        </ol>
+        <p>Esto se hace antes de publicar el sitio, no en el navegador, para que el catálogo se vea igual en cualquier navegador.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-tecnologias">
+      <div class="contenedor">
+        <h2 id="titulo-tecnologias">Tecnologías usadas</h2>
+        <dl class="tecnologias">
+          <div><dt>HTML5</dt><dd>Estructura con etiquetas semánticas: <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code> y <code>footer</code>.</dd></div>
+          <div><dt>CSS</dt><dd>Una hoja externa con variables, Flexbox, Grid, tres tamaños de pantalla y transiciones.</dd></div>
+          <div><dt>XML</dt><dd>Los datos de los destinos.</dd></div>
+          <div><dt>XSD</dt><dd>Las reglas que valida el XML.</dd></div>
+          <div><dt>XSLT</dt><dd>La transformación del XML en la tabla del catálogo.</dd></div>
+          <div><dt>JavaScript</dt><dd>El menú en móvil y la validación del formulario.</dd></div>
+          <div><dt>GitHub Pages</dt><dd>La publicación del sitio en línea.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-autor">
+      <div class="contenedor">
+        <aside class="autor" aria-labelledby="titulo-autor">
+          <h2 id="titulo-autor">Autor</h2>
+          <dl>
+            <dt>Nombre</dt><dd>David Amador Rocha</dd>
+            <dt>Matrícula</dt><dd>2023-0240</dd>
+            <dt>Asignatura</dt><dd>Diseño de Páginas y Aplicaciones Web I</dd>
+            <dt>Profesor</dt><dd>Hector Miguel Feliz Feliz</dd>
+            <dt>Universidad</dt><dd>Universidad Católica Tecnológica de Barahona (UCATEBA)</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <p class="pie__marca">Explora Barahona</p>
+      <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I, UCATEBA, 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

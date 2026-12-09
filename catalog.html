@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo – Explora Barahona</title>
+  <meta name="description" content="Catálogo de destinos turísticos de la provincia de Barahona con localidad, categoría y descripción.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='16' rx='14' ry='13' fill='%231AA6B7'/%3E%3Cellipse cx='12' cy='12' rx='6' ry='3' fill='white' opacity='.8'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Bricolage+Grotesque:wght@700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/menu.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__interior">
+      <a class="marca" href="index.html">Explora Barahona</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <header class="pagina-encabezado">
+      <div class="contenedor">
+        <h1>Catálogo de destinos</h1>
+        <p class="lead">Lugares de la provincia de Barahona, con su localidad, su categoría y una descripción.</p>
+      </div>
+    </header>
+
+    <section class="seccion" aria-label="Tabla de destinos">
+      <div class="contenedor">
+        <p class="pista-desplazar">Desliza la tabla hacia los lados para ver la categoría y la descripción.</p>
+        <!-- No editar a mano entre los marcadores: lo genera tools/generar_catalogo.py -->
+        <!-- CATALOGO:INICIO -->
+<div class="tabla-contenedor" role="region" tabindex="0" aria-label="Tabla de destinos turísticos de Barahona; se puede desplazar horizontalmente"><table class="tabla-destinos">
+<caption>
+          Destinos turísticos de Barahona (6 destinos)
+        </caption>
+<thead><tr>
+<th scope="col">ID</th>
+<th scope="col">Destino</th>
+<th scope="col">Localidad</th>
+<th scope="col">Categoría</th>
+<th scope="col">Descripción</th>
+</tr></thead>
+<tbody>
+<tr id="D01">
+<td>D01</td>
+<th scope="row">Playa San Rafael</th>
+<td>Paraíso</td>
+<td>Playa</td>
+<td>Playa del municipio de Paraíso donde un río de agua fresca se encuentra con el mar Caribe. Es un lugar popular para bañarse, comer pescado frito y pasar el día en familia.</td>
+</tr>
+<tr id="D02">
+<td>D02</td>
+<th scope="row">Balneario Los Patos</th>
+<td>Paraíso</td>
+<td>Río y balneario</td>
+<td>Un río muy corto de agua dulce desemboca en el mar a pocos pasos de la playa. Allí se puede alternar entre el agua fresca del río y el oleaje del Caribe.</td>
+</tr>
+<tr id="D03">
+<td>D03</td>
+<th scope="row">Laguna de Rincón</th>
+<td>Cabral</td>
+<td>Naturaleza</td>
+<td>Una de las lagunas de agua dulce más grandes del país, rodeada de vegetación y muy visitada por aves. Se recorre en bote y es un buen plan para ver la naturaleza con calma.</td>
+</tr>
+<tr id="D04">
+<td>D04</td>
+<th scope="row">Minas de Larimar</th>
+<td>Los Checheses, Bahoruco</td>
+<td>Cultura</td>
+<td>Zona de la sierra de donde se extrae el larimar, una piedra azul que solo se encuentra en República Dominicana. Es un buen lugar para conocer su historia y comprar joyas y artesanías hechas con ella.</td>
+</tr>
+<tr id="D05">
+<td>D05</td>
+<th scope="row">Cachote</th>
+<td>Cachote, Sierra de Bahoruco</td>
+<td>Ecoturismo</td>
+<td>Comunidad de montaña de clima fresco y bosque nublado, ideal para caminatas y observación de aves. Ofrece una experiencia de ecoturismo muy distinta a la de la costa.</td>
+</tr>
+<tr id="D06">
+<td>D06</td>
+<th scope="row">Polo Magnético</th>
+<td>Polo</td>
+<td>Atracción</td>
+<td>Tramo de carretera cerca de Polo donde los vehículos parecen subir solos la cuesta si se dejan en neutro. Se atribuye al magnetismo, aunque suele explicarse como una ilusión óptica del terreno.</td>
+</tr>
+</tbody>
+</table></div>
+<!-- CATALOGO:FIN -->
+        <p class="nota">Esta tabla se genera a partir de <code>data/datos.xml</code> con la hoja <code>data/catalogo.xsl</code>. Si el XML cambia, se vuelve a generar con <code>tools/generar_catalogo.py</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <p class="pie__marca">Explora Barahona</p>
+      <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I, UCATEBA, 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
